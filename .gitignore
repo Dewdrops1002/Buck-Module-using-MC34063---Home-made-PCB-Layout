@@ -1,0 +1,6 @@
+##Altium Project .gitignore prototype
+*.PrjPcbStructure
+Project Outputs for*
+Project Logs for*
+__Previews
+*.htm
